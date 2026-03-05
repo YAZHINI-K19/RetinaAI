@@ -1,0 +1,11 @@
+torch
+torchvision
+Pillow
+numpy
+matplotlib
+scikit-image
+opencv-python-headless
+fpdf
+fastapi
+uvicorn
+python-multipart
