@@ -91,7 +91,7 @@ function App() {
         <header className="header" style={{ textAlign: 'left', border: 'none', marginBottom: '2rem' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', marginBottom: '0.5rem' }}>
             <Eye size={38} color="var(--accent-color)" />
-            <h1 style={{ fontSize: '2.5rem', margin: 0 }}>RetiScan <span style={{ fontWeight: 300, color: 'var(--text-secondary)' }}>Analysis Tool</span></h1>
+            <h1 style={{ fontSize: '2.5rem', margin: 0 }}>RetinaAI <span style={{ fontWeight: 300, color: 'var(--text-secondary)' }}>Analysis Tool</span></h1>
           </div>
           <p style={{ fontSize: '1.1rem', color: 'var(--text-secondary)' }}>Clinical U-Net Segmentation & Morphological Diagnostics Platform</p>
         </header>
